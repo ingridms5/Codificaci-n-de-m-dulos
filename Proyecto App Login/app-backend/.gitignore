@@ -1,0 +1,21 @@
+# Dependencias de Node.js
+/node_modules
+
+# Archivos de configuración locales
+.env
+
+# Archivos de registro
+logs
+*.log
+*.lock
+
+package-lock.json
+# Archivos generados por el entorno de desarrollo
+/build
+/dist
+/.vscode
+/.idea
+
+# Archivos de respaldo
+*.bak
+*.backup
